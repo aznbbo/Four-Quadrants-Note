@@ -1,8 +1,8 @@
 {
-  "name": "my-electron-app",
-  "productName": "my-electron-app",
+  "name": "four-quadrants-note",
+  "productName": "四象限笔记",
   "version": "1.0.0",
-  "description": "My Electron application description",
+  "description": "基于 Electron 的四象限待办笔记应用",
   "main": "src/index.js",
   "scripts": {
     "start": "electron-forge start",
@@ -11,7 +11,11 @@
     "publish": "electron-forge publish",
     "lint": "echo \"No linting configured\""
   },
-  "keywords": [],
+  "keywords": [
+    "electron",
+    "notes",
+    "eisenhower-matrix"
+  ],
   "author": "henri",
   "license": "MIT",
   "dependencies": {
