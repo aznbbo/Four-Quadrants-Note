@@ -32,6 +32,16 @@
       <button type="submit">添加</button>
     </form>
 
+    <section class="toolbar" aria-label="任务筛选与排序">
+      <input id="task-search" type="search" placeholder="搜索待办" autocomplete="off" />
+      <select id="task-sort" aria-label="排序方式">
+        <option value="newest">最新创建</option>
+        <option value="oldest">最早创建</option>
+        <option value="az">名称 A-Z</option>
+      </select>
+      <button id="clear-completed" type="button" disabled>清除已完成</button>
+    </section>
+
     <main class="board" id="board">
       <section class="quadrant" data-quadrant="q1">
         <h2>Q1 重要且紧急</h2>
