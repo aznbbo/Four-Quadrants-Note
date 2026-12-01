@@ -9,10 +9,19 @@ const lists = document.querySelectorAll('.task-list');
 
 let tasks = loadTasks();
 
+function isValidTask(task) {
+  return (
+    task &&
+    typeof task.id === 'string' &&
+    typeof task.text === 'string' &&
+    QUADRANTS.includes(task.quadrant)
+  );
+}
+
 function loadTasks() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    return Array.isArray(saved) ? saved : [];
+    return Array.isArray(saved) ? saved.filter(isValidTask) : [];
   } catch {
     return [];
   }
